@@ -43,6 +43,8 @@ choice
         bool "Chinese"
     config LANGUAGE_ZH_TW
         bool "Chinese Traditional"
+    config LANGUAGE_ZH_HK
+        bool "Chinese (Cantonese)"
     config LANGUAGE_EN_US
         bool "English"
     config LANGUAGE_JA_JP
